@@ -23,3 +23,12 @@ maintainers. Each one is listed here once the fix has been released.
 | [stripe/stripe-php](https://github.com/stripe/stripe-php) | [#2189](https://github.com/stripe/stripe-php/issues/2189) `update_certs.php` replaced Stripe's curated CA bundle with the full Mozilla bundle | [#2198](https://github.com/stripe/stripe-php/pull/2198) removed the updater (10 Nov 2026), with matching changes in [stripe-python](https://github.com/stripe/stripe-python/pull/1973) and [stripe-ruby](https://github.com/stripe/stripe-ruby/pull/2030) |
 | [Seldaek/monolog](https://github.com/Seldaek/monolog) | Three private reports (9 Nov 2026): `LineFormatter` expanded placeholder-like text inside logged values and could strip the rest of the line; `SyslogFormatter` let a line break in a message start a second syslog record; `RedactingFormatter` missed secrets held in objects and in some escaped spellings | [#2099](https://github.com/Seldaek/monolog/pull/2099), [#2098](https://github.com/Seldaek/monolog/pull/2098) and [#2100](https://github.com/Seldaek/monolog/pull/2100), released as security fixes in [3.13.0](https://github.com/Seldaek/monolog/releases/tag/3.13.0) (16 Nov 2026) |
 | [league/csv](https://github.com/thephpleague/csv) | Follow-ups to the `CharsetConverter` advisory: a multibyte character split next to an invalid byte became `??`; a BOM was looked for at every chunk, so BOM-like bytes were stripped from the middle of a file; `SwapDelimiter` put stray bytes in front of the first field after a rewind | [#613](https://github.com/thephpleague/csv/pull/613), [#614](https://github.com/thephpleague/csv/pull/614) and [#616](https://github.com/thephpleague/csv/pull/616), released in [9.30.0](https://github.com/thephpleague/csv/releases/tag/9.30.0) (26 Nov 2026) |
+
+### Earlier open source
+
+| Project | Contribution |
+|---|---|
+| [dancryer/PHPCI](https://github.com/dancryer/PHPCI) | [#239](https://github.com/dancryer/PHPCI/pull/239) support for the `committer` parameter (merged 2013) |
+| [Nova-BI/nova-dashboard-manager](https://github.com/Nova-BI/nova-dashboard-manager) | [#23](https://github.com/Nova-BI/nova-dashboard-manager/pull/23) fix the type of `$visualisationTypes` (merged 2021) |
+
+**My own projects:** [multiloquent](https://github.com/localhost8080/multiloquent), a WordPress theme maintained since 2013 · [xml-sitemap-to-html](https://github.com/localhost8080/xml-sitemap-to-html), a sitemap-to-HTML script
