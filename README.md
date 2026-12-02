@@ -15,6 +15,8 @@ maintainers. Each one is listed here once the fix has been released.
 |---|---|---|---|---|
 | [laravel/framework](https://github.com/laravel/framework) | `exists` validation rule bypassed with integer or boolean input on MySQL/MariaDB, fixed in 12.73.0 and 13.43.0 | [GHSA-wwq3-m3j5-wv66](https://github.com/laravel/framework/security/advisories/GHSA-wwq3-m3j5-wv66) | pending | Medium |
 | [league/csv](https://github.com/thephpleague/csv) | `CharsetConverter` buffers the rest of the stream after one invalid byte (CPU and memory DoS), fixed in 9.28.1 and 9.29.1 | [GHSA-m9j4-54gj-jvf8](https://github.com/thephpleague/csv/security/advisories/GHSA-m9j4-54gj-jvf8) | pending | Medium |
+| [nesbot/carbon](https://github.com/CarbonPHP/carbon) | `CarbonInterval::fromString()` takes quadratic time in the number of parts (CPU exhaustion), fixed in 3.15.2 | [GHSA-5m4p-gmwq-gpww](https://github.com/CarbonPHP/carbon/security/advisories/GHSA-5m4p-gmwq-gpww) | [CVE-2026-140253](https://www.cve.org/CVERecord?id=CVE-2026-140253) | Medium |
+| [nesbot/carbon](https://github.com/CarbonPHP/carbon) | `isoFormat()` and `translatedFormat()` take quadratic time in the format length (CPU exhaustion), fixed in 3.15.2 | [GHSA-2v85-79j8-g549](https://github.com/CarbonPHP/carbon/security/advisories/GHSA-2v85-79j8-g549) | [CVE-2026-141398](https://www.cve.org/CVERecord?id=CVE-2026-141398) | Medium |
 
 ### Fixes released upstream
 
